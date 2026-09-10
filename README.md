@@ -1,9 +1,14 @@
 # Sales Chat
 
-- Rebranding ID: 67c56e48ec8500cd7eb06588
-- User ID: 67c0bec5d53534bf933f1d2c
-- App name: Sales Chat
-- Product name: Button Sender
+Sales Chat by Sales Chat.
 
-App logo: https://api.digibulkmarketing.com/media/rebranding/salles-chat/logo.png
-![App Logo](https://api.digibulkmarketing.com/media/rebranding/salles-chat/logo.png)
+## Installation
+
+### Windows
+1. Download the latest **`.exe`** installer from the [Releases page](https://github.com/digi-bulk-marketing/salles-chat/releases/latest).
+2. Run the installer and follow the prompts.
+3. Launch **Sales Chat** from the Start menu.
+
+## Updates
+
+Download the newest installer from the [Releases page](https://github.com/digi-bulk-marketing/salles-chat/releases/latest) and reinstall.
